@@ -1,0 +1,103 @@
+/* Font phép thuật */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Cormorant Garamond', serif;
+    background-image: url('../../../0_img/back.Nhanvat.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    color: #333;
+}
+
+/* Overlay mờ của trang cũ */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.6); /* mờ nền */
+    z-index: 1;
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(210,180,140,0.8);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    z-index: 9999 !important; /* ← thêm dòng này */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+
+/* Nút back phong cách phù thủy */
+header a.back-button {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #ffe9b3;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 14px;
+    border-radius: 30px;
+    border: 2px solid #e6c27a;
+    background-color: rgba(0, 0, 0, 0.45);
+    text-shadow: 0 0 6px gold;
+    box-shadow: 0 0 8px #d4b46a;
+    transition: 0.25s;
+}
+
+header a.back-button:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+    transform: scale(1.05);
+    box-shadow: 0 0 12px gold;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: auto;
+    font-family: 'Cinzel Decorative', serif;
+    text-shadow: 0 0 6px rgba(231, 217, 20, 0.941);
+}
+
+main {
+    padding: 100px 20px 20px 20px; /* đẩy xuống dưới header */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* KHUNG GIẤY */
+.paper-card {
+    position: relative;
+    background-image: url('../../../0_img/character.png');
+    background-size: 180%;
+    background-position: center;
+    width: 90%;
+    max-width: 700px;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    z-index: 10; /* tăng lên */
+    color: #000;
+    margin: auto-fit;
+}
+
+.paper-card * {
+    position: relative;
+    z-index: 20;
+    text-align: justify;
+}
+
+@media(max-width: 768px) {
+    .paper-card {
+        padding: 20px 15px;
+    }
+}

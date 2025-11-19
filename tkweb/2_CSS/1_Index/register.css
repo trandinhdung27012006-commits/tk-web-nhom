@@ -1,0 +1,72 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+
+    /* Ảnh nền */
+    background-image: url("../../0_img/login.jpg"); /* đổi thành ảnh nền của bạn */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Khung ô vuông */
+.box {
+    width: 350px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid white;
+    padding: 30px;
+    border-radius: 12px;
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.box h2 {
+    margin-bottom: 25px;
+    font-size: 32px;
+    text-shadow: 1px 1px 5px black;
+}
+
+/* Ô nhập */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 12px 0;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+/* Ảnh nút đăng ký */
+.login-btn {
+    margin-top: 15px;
+    width: 120px;
+    cursor: pointer;
+}
+
+/* Mũi tên quay về index chỉ còn ký hiệu */
+.back-arrow {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    background: none; /* xóa nền */
+    padding: 0;
+    transition: 0.2s;
+}
+
+.back-arrow:hover {
+    transform: translateX(-3px);
+    color: #ffeb3b; /* màu vàng khi hover */
+}

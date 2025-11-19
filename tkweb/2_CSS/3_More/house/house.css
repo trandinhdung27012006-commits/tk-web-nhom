@@ -1,0 +1,149 @@
+/* ===== NỀN ===== */
+body {
+    margin: 0;
+    font-family: "Playfair Display", serif;
+    background: url('../../../0_img/back.Trangchu.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    width: 100%;
+    height: 64px;
+    background: linear-gradient(to bottom, rgba(20, 0, 30, 0.9), rgba(0,0,0,0.55));
+    border-bottom: 3px solid #cfa93f;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    position: fixed;
+    top: 0; left: 0;
+    z-index: 1000;
+    box-shadow: 0 0 18px #000;
+}
+
+.navbar a {
+    color: #f7e29c;
+    font-family: "IM Fell English SC", serif;
+    font-size: 26px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    text-shadow:
+        0 0 8px #000,
+        0 0 14px #8b5df7;
+    transition: 0.25s;
+}
+
+.navbar a:hover {
+    color: #fff5c8;
+    text-shadow:
+        0 0 14px #c49bff,
+        0 0 22px #8d64ff;
+}
+
+.navbar a .arrow {
+    margin-right: 10px;
+    font-size: 26px;
+}
+
+/* ===== TIÊU ĐỀ HOUSES GIỮA NAVBAR ===== */
+.house-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Cinzel Decorative", serif; /* Font kiểu phù thủy */
+    font-size: 23px; /* nhỏ hơn */
+    letter-spacing: 2px;
+    color: #f7e29c;
+    text-shadow:
+        0 0 6px #000,
+        0 0 10px #d4aaff,
+        0 0 15px #916ee2;
+
+    pointer-events: none; /* không che nút Home */
+    
+    animation: magicFloat 3.5s ease-in-out infinite;
+}
+
+/* Hiệu ứng bay lượn nhẹ kiểu phép thuật */
+@keyframes magicFloat {
+    0% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(-3px); }
+    100% { transform: translateX(-50%) translateY(0); }
+}
+
+
+
+/* ===== CARD CONTAINER ===== */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 110px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* ===== CARD ===== */
+.card {
+    position: relative;
+    flex: 0 0 18%;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    height: 500px;
+
+    background: rgba(0,0,0,0.45);
+    box-shadow:
+        0 6px 15px rgba(0,0,0,0.5),
+        inset 0 0 12px rgba(255,255,255,0.1);
+
+    border: 3px solid rgba(207,169,63,0.4);
+    -webkit-backdrop-filter: blur(3px);
+    backdrop-filter: blur(3px);
+    width: 100%;
+    filter: brightness(1.15) contrast(1.25) saturate(1.2);
+    transition: 0.3s ease;
+}
+
+/* Hiệu ứng khi hover */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    border-color: #e7c85b;
+
+    box-shadow:
+        0 0 18px #e7c85b,
+        0 0 30px #b58aff,
+        inset 0 0 16px rgba(255,255,255,0.3);
+        filter: brightness(1.25) contrast(1.35) saturate(1.3);
+
+}
+
+/* Ảnh card */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.9) drop-shadow(0 0 10px #000);
+    transition: 0.3s;
+}
+
+.card:hover img {
+    filter: brightness(1.05) drop-shadow(0 0 15px #d8baff);
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 900px) {
+    .card {
+        flex: 0 0 40%;
+        height: 420px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .card {
+        flex: 0 0 85%;
+        height: 380px;
+    }
+}

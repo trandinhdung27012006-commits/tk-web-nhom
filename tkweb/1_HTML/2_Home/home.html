@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter Encyclopedia</title>
+    <link rel="stylesheet" href="../../2_CSS/2_Home/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Thanh công cụ -->
+    <div class="navbar">
+        <div class="logo">Harry Potter Encyclopedia</div>
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="quiz.php">Quiz</a>
+            <a href="contact.html">Contact</a>
+            <a class="logout-btn" onclick="openLogoutPopup()">Logout</a>
+        </div>
+    </div>
+
+    <!-- Popup xác nhận logout -->
+    <div id="logoutPopup" class="logout-popup">
+        <div class="logout-box">
+            <p>Xác nhận đăng xuất?</p>
+            <div class="logout-actions">
+                <button onclick="confirmLogout()">Yes</button>
+                <button onclick="closeLogoutPopup()">No</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Phần chính -->
+    <div class="main-content">
+        <img src="../../0_img/z7235151399459_2af92f61b273ac406cd016364fcef516-removebg-preview.png" alt="Logo chữ" >
+        <h1>Welcome to the Wizarding World<br>-where magic begins-</h1>
+
+        <!-- Thanh tìm kiếm -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+
+        <!-- 3 ô dưới -->
+        <div class="cards">
+            <div class="card" onclick="window.location.href='../3_More/character/character.html'">
+                <img src="../../0_img/mũ-removebg-preview.png" alt="Characters">
+                <p>Characters</p>
+            </div>
+            <div class="card" onclick="window.location.href='../3_More/magic.html'">
+                <img src="../../0_img/Logo.magic-removebg-preview.png" alt="Characters">
+                <p>Magic</p>
+            </div>
+            <div class="card" onclick="window.location.href='../3_More/house/houses.html'">
+                <img src="../../0_img/Logo.house-removebg-preview.png" alt="Houses">
+                <p>Houses</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../3_JS/2_Home/home.js"></script>
+</body>
+</html>

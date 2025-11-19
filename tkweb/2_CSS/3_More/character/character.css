@@ -1,0 +1,147 @@
+/* Font phép thuật */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap');
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('../../../0_img/back.Nhanvat.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-image: url('../../../0_link_anh_header.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(210, 180, 140, 0.7);
+}
+
+/* Nút back phong cách phù thủy */
+header a.back-button {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #ffe9b3;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 14px;
+    border-radius: 30px;
+    border: 2px solid #e6c27a;
+    background-color: rgba(0, 0, 0, 0.45);
+    text-shadow: 0 0 6px gold;
+    box-shadow: 0 0 8px #d4b46a;
+    transition: 0.25s;
+}
+
+header a.back-button:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+    transform: scale(1.05);
+    box-shadow: 0 0 12px gold;
+}
+
+header h1 {
+    font-size: 26px;
+    margin: 0;
+    font-family: 'Cinzel Decorative', serif;
+    text-shadow: 0 0 6px gold;
+    margin: auto;
+}
+
+/* Tiêu đề */
+h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    color: #f8e7b0;
+    text-shadow: 0 0 6px #c3a14a;
+    grid-column: 1 / -1; /* luôn chiếm toàn chiều ngang grid */
+    display: block;
+    padding: 15px;
+}
+
+/* Grid */
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 50px;
+}
+
+.character-grid + h2 {
+    margin-top: 50px;
+}
+
+/* CARD CLICKABLE */
+.character-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+
+    background-color: rgba(205, 203, 143, 0.9);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: 0.25s;
+    .character-card {
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+}
+
+.character-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 14px rgba(0,0,0,0.3);
+}
+
+/* Ảnh */
+.character-card img {
+    width: 90%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid #f2e6c9;
+    display: block;
+    margin: 10px auto;
+    aspect-ratio: 1 / 1;
+}
+
+/* Info */
+.character-info {
+    padding: 10px;
+    font-family: 'Cinzel Decorative', serif;
+}
+
+.character-info h3 {
+    margin: 10px 0 5px;
+    color: #4e2d00;
+    text-shadow: 0 0 4px #d1b274;
+}
+
+.character-info p {
+    margin: 0 0 10px;
+    color: #6a4b1a;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .character-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 480px) {
+    .character-grid {
+        grid-template-columns: 1fr;
+    }
+}
